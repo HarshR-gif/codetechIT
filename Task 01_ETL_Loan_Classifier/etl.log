@@ -1,0 +1,16 @@
+2026-01-18 15:24:01,882 - INFO - Scheduler started. Waiting for 9:00 AM...
+2026-01-18 15:27:03,659 - INFO - Scheduler started. Waiting for 9:00 AM...
+2026-01-18 15:28:04,289 - INFO - ETL Pipeline Started
+2026-01-18 15:28:04,290 - INFO - Starting data extraction
+2026-01-18 15:28:04,296 - INFO - Starting data transformation
+2026-01-18 15:28:04,310 - INFO - Starting model training
+2026-01-18 15:28:04,359 - INFO - Model trained successfully with accuracy: 0.8472222222222222
+2026-01-18 15:28:04,360 - INFO - ETL Pipeline Completed Successfully
+2026-01-18 15:28:04,383 - INFO - ETL Pipeline Started
+2026-01-18 15:28:04,383 - INFO - Starting data extraction
+2026-01-18 15:28:04,389 - INFO - Starting data transformation
+2026-01-18 15:28:04,402 - INFO - Starting model training
+2026-01-18 15:28:04,456 - INFO - Model trained successfully with accuracy: 0.8472222222222222
+2026-01-18 15:28:04,456 - INFO - ETL Pipeline Completed Successfully
+2026-01-18 15:28:22,544 - INFO - Scheduler started. Waiting for 9:00 AM...
+2026-01-18 15:31:40,296 - INFO - Scheduler started. Waiting for 9:00 AM...
